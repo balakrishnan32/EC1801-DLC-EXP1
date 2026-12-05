@@ -84,8 +84,7 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-<img width="1042" height="552" alt="image" src="https://github.com/user-attachments/assets/c6766595-7e00-4232-886a-5a9bae92c237" />
-
+<img width="1042" height="552" alt="image" src="https://github.com/user-attachments/assets/a56d8be6-3fa6-4412-82f9-7e8d8e1c37ef" />
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
